@@ -1,10 +1,11 @@
 
 
 
+import { Metadata } from 'next';
 import Link from 'next/link';
 import css from './not-found.module.css';
 
-export const metadata = {
+export const metadata: Metadata = {
   title: '404 - Page Not Found | NoteHub',
   description: 'Sorry, the page you are looking for does not exist.',
   openGraph: {

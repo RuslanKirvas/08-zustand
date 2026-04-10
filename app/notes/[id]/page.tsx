@@ -44,3 +44,4 @@ export default async function NoteModalPage({ params }: PageProps) {
     </HydrationBoundary>
   );
 }
+
